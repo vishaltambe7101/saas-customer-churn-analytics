@@ -1,0 +1,301 @@
+Customer_ID,Company_Name,Industry,Company_Size,Region,Acquisition_Channel,Signup_Date,Plan_Tier,Monthly_Price_USD,Contract_Type,Account_Status,Churn_Date,Churn_Reason,Tenure_Months,Total_Revenue_LTV
+SAAS-3001,Media Corp 001,Media,Mid-Market,Europe,Product-Led,2025-09-12,Growth,149,Monthly,Active,,,9,1341
+SAAS-3002,EdTech Corp 002,EdTech,SMB,Europe,Partner Referral,2025-04-07,Growth,149,Monthly,Active,,,14,2086
+SAAS-3003,EdTech Corp 003,EdTech,Mid-Market,Latin America,Product-Led,2024-06-06,Growth,149,Annual,Active,,,25,3725
+SAAS-3004,Media Corp 004,Media,Enterprise,Europe,Organic Search,2025-04-15,Enterprise,999,Monthly,Active,,,14,13986
+SAAS-3005,FinTech Corp 005,FinTech,SMB,Asia-Pacific,Organic Search,2025-08-14,Growth,149,Monthly,Churned,2025-12-12,Missing Features,4,596
+SAAS-3006,E-Commerce Corp 006,E-Commerce,SMB,Asia-Pacific,Organic Search,2024-01-16,Pro,399,Annual,Active,,,29,11571
+SAAS-3007,Logistics Corp 007,Logistics,SMB,North America,Partner Referral,2025-09-19,Growth,149,Monthly,Churned,2025-10-19,Low Adoption,1,149
+SAAS-3008,EdTech Corp 008,EdTech,SMB,Latin America,Product-Led,2024-12-30,Starter,49,Annual,Active,,,18,882
+SAAS-3009,FinTech Corp 009,FinTech,Mid-Market,Latin America,Organic Search,2025-04-11,Growth,149,Monthly,Active,,,14,2086
+SAAS-3010,E-Commerce Corp 010,E-Commerce,SMB,Asia-Pacific,Partner Referral,2025-04-09,Starter,49,Monthly,Churned,2025-12-05,Low Adoption,8,392
+SAAS-3011,Healthcare Corp 011,Healthcare,Mid-Market,Latin America,Organic Search,2024-11-29,Pro,399,Annual,Active,,,19,7581
+SAAS-3012,Logistics Corp 012,Logistics,SMB,Latin America,Outbound Sales,2024-03-08,Starter,49,Annual,Active,,,28,1372
+SAAS-3013,Healthcare Corp 013,Healthcare,Mid-Market,North America,Product-Led,2025-05-13,Growth,149,Monthly,Active,,,13,1937
+SAAS-3014,Logistics Corp 014,Logistics,SMB,Latin America,Partner Referral,2025-05-21,Growth,149,Monthly,Churned,2025-08-19,Poor Support,3,447
+SAAS-3015,Healthcare Corp 015,Healthcare,SMB,Asia-Pacific,Outbound Sales,2025-09-22,Growth,149,Monthly,Active,,,9,1341
+SAAS-3016,Media Corp 016,Media,Enterprise,Asia-Pacific,Organic Search,2025-08-19,Pro,399,Monthly,Churned,2026-01-16,Price / Budget,5,1995
+SAAS-3017,Logistics Corp 017,Logistics,Mid-Market,Asia-Pacific,Organic Search,2024-10-15,Enterprise,999,Annual,Active,,,20,19980
+SAAS-3018,EdTech Corp 018,EdTech,Mid-Market,Europe,Outbound Sales,2024-05-22,Growth,149,Monthly,Active,,,25,3725
+SAAS-3019,FinTech Corp 019,FinTech,SMB,North America,Paid Ads,2026-01-08,Growth,149,Annual,Active,,,5,745
+SAAS-3020,EdTech Corp 020,EdTech,Mid-Market,Latin America,Product-Led,2025-03-10,Pro,399,Annual,Active,,,15,5985
+SAAS-3021,Media Corp 021,Media,Mid-Market,Latin America,Product-Led,2025-08-13,Growth,149,Annual,Active,,,10,1490
+SAAS-3022,Media Corp 022,Media,Mid-Market,Asia-Pacific,Outbound Sales,2025-06-13,Growth,149,Annual,Churned,2026-02-08,Price / Budget,8,1192
+SAAS-3023,FinTech Corp 023,FinTech,Enterprise,North America,Outbound Sales,2025-04-09,Enterprise,999,Annual,Active,,,14,13986
+SAAS-3024,FinTech Corp 024,FinTech,Mid-Market,Asia-Pacific,Product-Led,2024-09-23,Growth,149,Monthly,Churned,2024-11-22,Switched to Competitor,2,298
+SAAS-3025,Healthcare Corp 025,Healthcare,Mid-Market,Asia-Pacific,Partner Referral,2024-05-15,Pro,399,Annual,Active,,,25,9975
+SAAS-3026,E-Commerce Corp 026,E-Commerce,Mid-Market,Asia-Pacific,Paid Ads,2025-05-11,Growth,149,Monthly,Churned,2025-07-10,Missing Features,2,298
+SAAS-3027,EdTech Corp 027,EdTech,SMB,Latin America,Paid Ads,2024-08-03,Growth,149,Annual,Churned,2025-04-30,Price / Budget,9,1341
+SAAS-3028,Media Corp 028,Media,Enterprise,Europe,Outbound Sales,2025-11-30,Enterprise,999,Annual,Active,,,7,6993
+SAAS-3029,Logistics Corp 029,Logistics,Mid-Market,North America,Organic Search,2025-06-28,Pro,399,Monthly,Active,,,12,4788
+SAAS-3030,Media Corp 030,Media,Mid-Market,Latin America,Paid Ads,2026-01-21,Pro,399,Monthly,Active,,,5,1995
+SAAS-3031,FinTech Corp 031,FinTech,SMB,North America,Outbound Sales,2024-12-25,Starter,49,Monthly,Churned,2025-01-24,Poor Support,1,49
+SAAS-3032,FinTech Corp 032,FinTech,Mid-Market,North America,Organic Search,2025-09-11,Growth,149,Annual,Active,,,9,1341
+SAAS-3033,E-Commerce Corp 033,E-Commerce,SMB,North America,Outbound Sales,2024-10-10,Growth,149,Annual,Active,,,20,2980
+SAAS-3034,EdTech Corp 034,EdTech,SMB,North America,Partner Referral,2024-09-28,Starter,49,Monthly,Active,,,21,1029
+SAAS-3035,Healthcare Corp 035,Healthcare,Mid-Market,Latin America,Paid Ads,2025-09-20,Pro,399,Annual,Active,,,9,3591
+SAAS-3036,EdTech Corp 036,EdTech,SMB,North America,Organic Search,2025-11-11,Starter,49,Monthly,Churned,2026-03-11,Poor Support,4,196
+SAAS-3037,EdTech Corp 037,EdTech,Mid-Market,North America,Product-Led,2024-08-19,Growth,149,Annual,Active,,,22,3278
+SAAS-3038,EdTech Corp 038,EdTech,SMB,North America,Partner Referral,2025-07-01,Growth,149,Monthly,Active,,,12,1788
+SAAS-3039,FinTech Corp 039,FinTech,Enterprise,Europe,Partner Referral,2025-12-13,Enterprise,999,Annual,Active,,,6,5994
+SAAS-3040,FinTech Corp 040,FinTech,SMB,Europe,Outbound Sales,2025-02-02,Starter,49,Monthly,Churned,2026-04-28,Price / Budget,15,735
+SAAS-3041,Healthcare Corp 041,Healthcare,Mid-Market,Latin America,Product-Led,2024-06-01,Pro,399,Annual,Churned,2026-05-22,Missing Features,24,9576
+SAAS-3042,Media Corp 042,Media,Mid-Market,North America,Paid Ads,2025-10-09,Growth,149,Monthly,Active,,,8,1192
+SAAS-3043,FinTech Corp 043,FinTech,SMB,Europe,Organic Search,2024-07-26,Starter,49,Annual,Active,,,23,1127
+SAAS-3044,Healthcare Corp 044,Healthcare,SMB,Europe,Organic Search,2025-08-30,Starter,49,Monthly,Churned,2026-03-28,Missing Features,7,343
+SAAS-3045,FinTech Corp 045,FinTech,SMB,Latin America,Paid Ads,2024-01-17,Growth,149,Monthly,Churned,2024-04-16,Poor Support,3,447
+SAAS-3046,Healthcare Corp 046,Healthcare,SMB,Asia-Pacific,Product-Led,2025-04-06,Starter,49,Annual,Active,,,15,735
+SAAS-3047,Media Corp 047,Media,Mid-Market,Asia-Pacific,Partner Referral,2025-03-04,Growth,149,Monthly,Churned,2025-11-29,Price / Budget,9,1341
+SAAS-3048,EdTech Corp 048,EdTech,Mid-Market,Europe,Partner Referral,2024-02-24,Growth,149,Annual,Active,,,28,4172
+SAAS-3049,FinTech Corp 049,FinTech,Mid-Market,Asia-Pacific,Paid Ads,2025-03-21,Growth,149,Monthly,Active,,,15,2235
+SAAS-3050,Healthcare Corp 050,Healthcare,Mid-Market,Latin America,Product-Led,2024-04-28,Growth,149,Monthly,Active,,,26,3874
+SAAS-3051,Manufacturing Corp 051,Manufacturing,SMB,Europe,Organic Search,2024-08-30,Growth,149,Annual,Active,,,22,3278
+SAAS-3052,Healthcare Corp 052,Healthcare,SMB,Latin America,Paid Ads,2025-01-31,Starter,49,Monthly,Churned,2026-01-26,Switched to Competitor,12,588
+SAAS-3053,Healthcare Corp 053,Healthcare,SMB,Latin America,Outbound Sales,2025-03-04,Starter,49,Monthly,Active,,,16,784
+SAAS-3054,Logistics Corp 054,Logistics,Enterprise,Europe,Organic Search,2025-02-25,Enterprise,999,Annual,Active,,,16,15984
+SAAS-3055,Media Corp 055,Media,Enterprise,Europe,Partner Referral,2025-03-20,Enterprise,999,Monthly,Churned,2026-01-14,Price / Budget,10,9990
+SAAS-3056,Logistics Corp 056,Logistics,SMB,Latin America,Outbound Sales,2026-03-28,Growth,149,Monthly,Active,,,3,447
+SAAS-3057,Healthcare Corp 057,Healthcare,SMB,Europe,Organic Search,2024-01-17,Starter,49,Monthly,Active,,,29,1421
+SAAS-3058,Manufacturing Corp 058,Manufacturing,SMB,Latin America,Paid Ads,2026-03-19,Growth,149,Monthly,Active,,,3,447
+SAAS-3059,FinTech Corp 059,FinTech,SMB,Asia-Pacific,Product-Led,2025-07-09,Growth,149,Monthly,Active,,,11,1639
+SAAS-3060,FinTech Corp 060,FinTech,SMB,Asia-Pacific,Outbound Sales,2025-09-25,Starter,49,Monthly,Active,,,9,441
+SAAS-3061,Healthcare Corp 061,Healthcare,Mid-Market,Latin America,Product-Led,2025-12-20,Growth,149,Annual,Active,,,6,894
+SAAS-3062,FinTech Corp 062,FinTech,SMB,Asia-Pacific,Outbound Sales,2025-05-12,Starter,49,Annual,Active,,,13,637
+SAAS-3063,E-Commerce Corp 063,E-Commerce,Mid-Market,North America,Paid Ads,2025-04-13,Growth,149,Monthly,Churned,2025-06-12,Price / Budget,2,298
+SAAS-3064,Manufacturing Corp 064,Manufacturing,SMB,North America,Partner Referral,2025-03-02,Pro,399,Annual,Active,,,16,6384
+SAAS-3065,Healthcare Corp 065,Healthcare,SMB,Europe,Product-Led,2025-10-22,Starter,49,Monthly,Active,,,8,392
+SAAS-3066,EdTech Corp 066,EdTech,SMB,Europe,Partner Referral,2024-06-24,Growth,149,Monthly,Active,,,24,3576
+SAAS-3067,EdTech Corp 067,EdTech,Enterprise,Europe,Product-Led,2024-10-19,Pro,399,Annual,Active,,,20,7980
+SAAS-3068,FinTech Corp 068,FinTech,Enterprise,Europe,Outbound Sales,2024-09-23,Enterprise,999,Annual,Active,,,21,20979
+SAAS-3069,Logistics Corp 069,Logistics,Enterprise,Asia-Pacific,Organic Search,2024-01-26,Enterprise,999,Annual,Active,,,29,28971
+SAAS-3070,E-Commerce Corp 070,E-Commerce,Mid-Market,Asia-Pacific,Outbound Sales,2024-10-23,Enterprise,999,Annual,Active,,,20,19980
+SAAS-3071,Media Corp 071,Media,SMB,North America,Paid Ads,2025-11-25,Growth,149,Monthly,Active,,,7,1043
+SAAS-3072,Logistics Corp 072,Logistics,Mid-Market,Europe,Partner Referral,2024-07-19,Growth,149,Monthly,Active,,,23,3427
+SAAS-3073,EdTech Corp 073,EdTech,SMB,North America,Partner Referral,2025-02-11,Starter,49,Annual,Active,,,16,784
+SAAS-3074,Manufacturing Corp 074,Manufacturing,Mid-Market,Europe,Outbound Sales,2026-01-29,Enterprise,999,Monthly,Active,,,5,4995
+SAAS-3075,Logistics Corp 075,Logistics,SMB,Europe,Partner Referral,2025-05-01,Pro,399,Annual,Active,,,14,5586
+SAAS-3076,EdTech Corp 076,EdTech,Mid-Market,Asia-Pacific,Outbound Sales,2024-06-28,Pro,399,Annual,Active,,,24,9576
+SAAS-3077,Manufacturing Corp 077,Manufacturing,Mid-Market,Asia-Pacific,Outbound Sales,2025-07-26,Pro,399,Annual,Active,,,11,4389
+SAAS-3078,Media Corp 078,Media,Mid-Market,Asia-Pacific,Outbound Sales,2024-07-02,Pro,399,Monthly,Churned,2025-03-29,Low Adoption,9,3591
+SAAS-3079,Logistics Corp 079,Logistics,SMB,Asia-Pacific,Outbound Sales,2025-12-11,Growth,149,Monthly,Active,,,6,894
+SAAS-3080,E-Commerce Corp 080,E-Commerce,SMB,Europe,Partner Referral,2024-06-16,Starter,49,Monthly,Active,,,24,1176
+SAAS-3081,FinTech Corp 081,FinTech,Mid-Market,Europe,Organic Search,2025-09-05,Pro,399,Annual,Active,,,9,3591
+SAAS-3082,FinTech Corp 082,FinTech,Mid-Market,Asia-Pacific,Paid Ads,2024-01-14,Growth,149,Monthly,Active,,,29,4321
+SAAS-3083,Healthcare Corp 083,Healthcare,Mid-Market,Europe,Product-Led,2025-09-20,Pro,399,Annual,Active,,,9,3591
+SAAS-3084,FinTech Corp 084,FinTech,Mid-Market,North America,Outbound Sales,2024-12-22,Growth,149,Monthly,Active,,,18,2682
+SAAS-3085,FinTech Corp 085,FinTech,Mid-Market,North America,Paid Ads,2024-05-11,Enterprise,999,Annual,Active,,,26,25974
+SAAS-3086,FinTech Corp 086,FinTech,SMB,Latin America,Outbound Sales,2024-02-13,Starter,49,Monthly,Active,,,28,1372
+SAAS-3087,E-Commerce Corp 087,E-Commerce,Mid-Market,North America,Organic Search,2025-09-08,Growth,149,Annual,Active,,,9,1341
+SAAS-3088,E-Commerce Corp 088,E-Commerce,SMB,Europe,Product-Led,2025-08-06,Starter,49,Annual,Active,,,10,490
+SAAS-3089,FinTech Corp 089,FinTech,Enterprise,North America,Paid Ads,2025-05-31,Enterprise,999,Annual,Active,,,13,12987
+SAAS-3090,EdTech Corp 090,EdTech,SMB,Europe,Outbound Sales,2024-04-25,Growth,149,Monthly,Active,,,26,3874
+SAAS-3091,Media Corp 091,Media,SMB,Asia-Pacific,Outbound Sales,2024-04-28,Starter,49,Monthly,Active,,,26,1274
+SAAS-3092,E-Commerce Corp 092,E-Commerce,Enterprise,Latin America,Paid Ads,2024-03-12,Enterprise,999,Annual,Active,,,28,27972
+SAAS-3093,EdTech Corp 093,EdTech,Mid-Market,North America,Organic Search,2024-05-26,Growth,149,Annual,Active,,,25,3725
+SAAS-3094,Healthcare Corp 094,Healthcare,SMB,Latin America,Organic Search,2024-08-26,Growth,149,Annual,Active,,,22,3278
+SAAS-3095,EdTech Corp 095,EdTech,Mid-Market,Latin America,Outbound Sales,2025-06-07,Growth,149,Annual,Active,,,12,1788
+SAAS-3096,FinTech Corp 096,FinTech,Mid-Market,North America,Outbound Sales,2025-11-25,Growth,149,Monthly,Active,,,7,1043
+SAAS-3097,Media Corp 097,Media,Mid-Market,Latin America,Outbound Sales,2024-07-25,Growth,149,Monthly,Active,,,23,3427
+SAAS-3098,Manufacturing Corp 098,Manufacturing,SMB,Latin America,Organic Search,2025-01-27,Starter,49,Annual,Active,,,17,833
+SAAS-3099,EdTech Corp 099,EdTech,SMB,Asia-Pacific,Outbound Sales,2025-05-14,Growth,149,Monthly,Active,,,13,1937
+SAAS-3100,Manufacturing Corp 100,Manufacturing,SMB,North America,Outbound Sales,2024-09-26,Starter,49,Annual,Active,,,21,1029
+SAAS-3101,Logistics Corp 101,Logistics,SMB,Asia-Pacific,Partner Referral,2026-01-29,Growth,149,Annual,Active,,,5,745
+SAAS-3102,FinTech Corp 102,FinTech,Mid-Market,Europe,Paid Ads,2025-10-25,Growth,149,Monthly,Active,,,8,1192
+SAAS-3103,E-Commerce Corp 103,E-Commerce,SMB,Latin America,Product-Led,2025-06-11,Pro,399,Annual,Active,,,12,4788
+SAAS-3104,E-Commerce Corp 104,E-Commerce,Mid-Market,Latin America,Organic Search,2025-12-08,Pro,399,Annual,Active,,,6,2394
+SAAS-3105,EdTech Corp 105,EdTech,SMB,North America,Product-Led,2024-08-07,Starter,49,Monthly,Active,,,23,1127
+SAAS-3106,FinTech Corp 106,FinTech,Mid-Market,Asia-Pacific,Organic Search,2025-08-03,Pro,399,Annual,Active,,,11,4389
+SAAS-3107,EdTech Corp 107,EdTech,Mid-Market,Asia-Pacific,Paid Ads,2025-02-28,Pro,399,Annual,Active,,,16,6384
+SAAS-3108,Logistics Corp 108,Logistics,SMB,Latin America,Partner Referral,2025-10-15,Starter,49,Monthly,Active,,,8,392
+SAAS-3109,Healthcare Corp 109,Healthcare,SMB,Europe,Paid Ads,2024-06-03,Growth,149,Annual,Active,,,25,3725
+SAAS-3110,E-Commerce Corp 110,E-Commerce,Mid-Market,Europe,Partner Referral,2025-12-04,Pro,399,Annual,Active,,,6,2394
+SAAS-3111,Logistics Corp 111,Logistics,Enterprise,Latin America,Organic Search,2024-07-25,Pro,399,Annual,Active,,,23,9177
+SAAS-3112,Manufacturing Corp 112,Manufacturing,SMB,North America,Partner Referral,2025-09-08,Starter,49,Monthly,Active,,,9,441
+SAAS-3113,Healthcare Corp 113,Healthcare,SMB,North America,Product-Led,2025-11-11,Growth,149,Annual,Active,,,7,1043
+SAAS-3114,Manufacturing Corp 114,Manufacturing,Mid-Market,Asia-Pacific,Product-Led,2026-01-24,Growth,149,Annual,Active,,,5,745
+SAAS-3115,EdTech Corp 115,EdTech,SMB,North America,Outbound Sales,2025-06-30,Starter,49,Annual,Active,,,12,588
+SAAS-3116,EdTech Corp 116,EdTech,Mid-Market,Asia-Pacific,Organic Search,2025-10-22,Enterprise,999,Annual,Active,,,8,7992
+SAAS-3117,Logistics Corp 117,Logistics,SMB,Asia-Pacific,Organic Search,2025-07-01,Growth,149,Annual,Active,,,12,1788
+SAAS-3118,Manufacturing Corp 118,Manufacturing,Mid-Market,Asia-Pacific,Paid Ads,2024-06-13,Enterprise,999,Annual,Active,,,24,23976
+SAAS-3119,Manufacturing Corp 119,Manufacturing,Mid-Market,Latin America,Outbound Sales,2026-01-24,Pro,399,Annual,Active,,,5,1995
+SAAS-3120,FinTech Corp 120,FinTech,SMB,Asia-Pacific,Outbound Sales,2025-12-12,Starter,49,Monthly,Active,,,6,294
+SAAS-3121,Healthcare Corp 121,Healthcare,Mid-Market,Asia-Pacific,Product-Led,2024-03-25,Growth,149,Monthly,Active,,,27,4023
+SAAS-3122,Manufacturing Corp 122,Manufacturing,Enterprise,Latin America,Outbound Sales,2026-01-22,Pro,399,Annual,Active,,,5,1995
+SAAS-3123,Healthcare Corp 123,Healthcare,SMB,Latin America,Product-Led,2024-08-17,Starter,49,Monthly,Active,,,22,1078
+SAAS-3124,E-Commerce Corp 124,E-Commerce,Mid-Market,Europe,Organic Search,2025-02-14,Pro,399,Annual,Active,,,16,6384
+SAAS-3125,Media Corp 125,Media,Mid-Market,Latin America,Outbound Sales,2024-05-01,Growth,149,Monthly,Active,,,26,3874
+SAAS-3126,Healthcare Corp 126,Healthcare,SMB,Europe,Product-Led,2024-08-08,Pro,399,Annual,Active,,,23,9177
+SAAS-3127,E-Commerce Corp 127,E-Commerce,SMB,Latin America,Paid Ads,2025-01-13,Growth,149,Monthly,Churned,2026-05-08,Missing Features,16,2384
+SAAS-3128,Media Corp 128,Media,SMB,Latin America,Product-Led,2024-09-19,Starter,49,Monthly,Churned,2025-05-17,Low Adoption,8,392
+SAAS-3129,Manufacturing Corp 129,Manufacturing,SMB,Asia-Pacific,Product-Led,2025-09-26,Starter,49,Annual,Active,,,9,441
+SAAS-3130,E-Commerce Corp 130,E-Commerce,SMB,Latin America,Partner Referral,2025-04-24,Starter,49,Monthly,Active,,,14,686
+SAAS-3131,Manufacturing Corp 131,Manufacturing,Enterprise,Asia-Pacific,Partner Referral,2025-03-16,Pro,399,Monthly,Active,,,15,5985
+SAAS-3132,Manufacturing Corp 132,Manufacturing,Enterprise,Latin America,Organic Search,2024-07-12,Pro,399,Annual,Churned,2025-04-08,Missing Features,9,3591
+SAAS-3133,E-Commerce Corp 133,E-Commerce,Enterprise,Latin America,Outbound Sales,2025-05-19,Pro,399,Monthly,Active,,,13,5187
+SAAS-3134,Logistics Corp 134,Logistics,Enterprise,Europe,Product-Led,2024-01-05,Enterprise,999,Annual,Active,,,30,29970
+SAAS-3135,FinTech Corp 135,FinTech,SMB,North America,Outbound Sales,2025-01-17,Growth,149,Annual,Active,,,17,2533
+SAAS-3136,Media Corp 136,Media,Enterprise,North America,Partner Referral,2024-02-14,Enterprise,999,Monthly,Active,,,28,27972
+SAAS-3137,Manufacturing Corp 137,Manufacturing,SMB,Asia-Pacific,Partner Referral,2026-03-28,Starter,49,Monthly,Active,,,3,147
+SAAS-3138,FinTech Corp 138,FinTech,SMB,Europe,Paid Ads,2025-02-01,Growth,149,Monthly,Active,,,17,2533
+SAAS-3139,Media Corp 139,Media,Mid-Market,Asia-Pacific,Organic Search,2025-01-11,Pro,399,Annual,Active,,,17,6783
+SAAS-3140,Manufacturing Corp 140,Manufacturing,SMB,Europe,Outbound Sales,2025-10-07,Starter,49,Monthly,Churned,2026-02-04,Missing Features,4,196
+SAAS-3141,Media Corp 141,Media,Mid-Market,Asia-Pacific,Outbound Sales,2025-03-23,Growth,149,Annual,Active,,,15,2235
+SAAS-3142,EdTech Corp 142,EdTech,SMB,North America,Product-Led,2024-03-19,Pro,399,Annual,Active,,,27,10773
+SAAS-3143,E-Commerce Corp 143,E-Commerce,SMB,North America,Product-Led,2024-01-17,Starter,49,Annual,Churned,2024-07-15,Low Adoption,6,294
+SAAS-3144,Media Corp 144,Media,SMB,Latin America,Product-Led,2024-09-28,Starter,49,Annual,Active,,,21,1029
+SAAS-3145,EdTech Corp 145,EdTech,Mid-Market,North America,Outbound Sales,2024-04-29,Growth,149,Annual,Active,,,26,3874
+SAAS-3146,E-Commerce Corp 146,E-Commerce,Mid-Market,Asia-Pacific,Outbound Sales,2024-11-05,Growth,149,Monthly,Churned,2024-12-05,Missing Features,1,149
+SAAS-3147,EdTech Corp 147,EdTech,Mid-Market,Europe,Organic Search,2024-11-04,Pro,399,Annual,Active,,,20,7980
+SAAS-3148,EdTech Corp 148,EdTech,SMB,Latin America,Product-Led,2024-09-05,Starter,49,Monthly,Active,,,22,1078
+SAAS-3149,Manufacturing Corp 149,Manufacturing,SMB,Asia-Pacific,Organic Search,2025-05-14,Starter,49,Monthly,Active,,,13,637
+SAAS-3150,Logistics Corp 150,Logistics,SMB,Asia-Pacific,Product-Led,2024-03-06,Starter,49,Monthly,Active,,,28,1372
+SAAS-3151,Media Corp 151,Media,SMB,Europe,Partner Referral,2026-01-13,Starter,49,Monthly,Churned,2026-03-14,Poor Support,2,98
+SAAS-3152,EdTech Corp 152,EdTech,SMB,Asia-Pacific,Outbound Sales,2025-03-02,Growth,149,Annual,Active,,,16,2384
+SAAS-3153,E-Commerce Corp 153,E-Commerce,Mid-Market,North America,Outbound Sales,2024-05-12,Growth,149,Monthly,Active,,,25,3725
+SAAS-3154,Healthcare Corp 154,Healthcare,Mid-Market,North America,Partner Referral,2024-09-24,Growth,149,Monthly,Active,,,21,3129
+SAAS-3155,FinTech Corp 155,FinTech,Mid-Market,North America,Product-Led,2024-08-17,Pro,399,Annual,Active,,,22,8778
+SAAS-3156,Media Corp 156,Media,SMB,North America,Outbound Sales,2026-03-29,Starter,49,Annual,Churned,2026-04-28,Poor Support,1,49
+SAAS-3157,Logistics Corp 157,Logistics,SMB,North America,Paid Ads,2025-01-05,Starter,49,Monthly,Active,,,18,882
+SAAS-3158,E-Commerce Corp 158,E-Commerce,SMB,Europe,Organic Search,2024-07-25,Starter,49,Monthly,Active,,,23,1127
+SAAS-3159,Healthcare Corp 159,Healthcare,SMB,Asia-Pacific,Outbound Sales,2025-01-04,Growth,149,Monthly,Active,,,18,2682
+SAAS-3160,EdTech Corp 160,EdTech,Enterprise,Asia-Pacific,Organic Search,2025-03-29,Pro,399,Annual,Active,,,15,5985
+SAAS-3161,EdTech Corp 161,EdTech,SMB,North America,Paid Ads,2025-08-11,Starter,49,Monthly,Active,,,10,490
+SAAS-3162,Media Corp 162,Media,Mid-Market,Asia-Pacific,Partner Referral,2024-12-18,Growth,149,Monthly,Active,,,18,2682
+SAAS-3163,Logistics Corp 163,Logistics,Mid-Market,Latin America,Partner Referral,2026-03-11,Pro,399,Annual,Churned,2026-05-10,Low Adoption,2,798
+SAAS-3164,E-Commerce Corp 164,E-Commerce,SMB,Asia-Pacific,Product-Led,2024-12-14,Growth,149,Monthly,Churned,2025-09-10,Missing Features,9,1341
+SAAS-3165,Media Corp 165,Media,SMB,Asia-Pacific,Partner Referral,2025-10-04,Starter,49,Monthly,Active,,,8,392
+SAAS-3166,E-Commerce Corp 166,E-Commerce,Enterprise,Europe,Partner Referral,2024-11-02,Pro,399,Annual,Active,,,20,7980
+SAAS-3167,Logistics Corp 167,Logistics,Mid-Market,Asia-Pacific,Outbound Sales,2024-04-10,Growth,149,Monthly,Active,,,27,4023
+SAAS-3168,EdTech Corp 168,EdTech,SMB,Latin America,Product-Led,2025-07-26,Starter,49,Monthly,Churned,2026-03-23,Low Adoption,8,392
+SAAS-3169,Manufacturing Corp 169,Manufacturing,SMB,Europe,Outbound Sales,2025-12-29,Starter,49,Annual,Active,,,6,294
+SAAS-3170,Media Corp 170,Media,SMB,Asia-Pacific,Organic Search,2025-09-08,Growth,149,Monthly,Active,,,9,1341
+SAAS-3171,E-Commerce Corp 171,E-Commerce,SMB,Latin America,Organic Search,2026-03-21,Starter,49,Annual,Active,,,3,147
+SAAS-3172,Manufacturing Corp 172,Manufacturing,Mid-Market,North America,Organic Search,2025-07-14,Growth,149,Annual,Active,,,11,1639
+SAAS-3173,Manufacturing Corp 173,Manufacturing,Mid-Market,Europe,Paid Ads,2025-05-31,Pro,399,Annual,Active,,,13,5187
+SAAS-3174,EdTech Corp 174,EdTech,SMB,Latin America,Partner Referral,2025-07-07,Starter,49,Annual,Active,,,11,539
+SAAS-3175,Media Corp 175,Media,Mid-Market,Asia-Pacific,Product-Led,2025-10-22,Growth,149,Monthly,Churned,2026-03-21,Poor Support,5,745
+SAAS-3176,Manufacturing Corp 176,Manufacturing,SMB,North America,Organic Search,2025-11-05,Pro,399,Annual,Churned,2026-01-04,Missing Features,2,798
+SAAS-3177,Manufacturing Corp 177,Manufacturing,Mid-Market,Asia-Pacific,Outbound Sales,2025-08-26,Growth,149,Annual,Churned,2026-03-24,Missing Features,7,1043
+SAAS-3178,FinTech Corp 178,FinTech,SMB,North America,Product-Led,2024-06-21,Starter,49,Monthly,Active,,,24,1176
+SAAS-3179,Logistics Corp 179,Logistics,Enterprise,Europe,Organic Search,2025-12-31,Pro,399,Annual,Active,,,6,2394
+SAAS-3180,Healthcare Corp 180,Healthcare,SMB,Europe,Outbound Sales,2025-06-04,Growth,149,Monthly,Churned,2025-07-04,Switched to Competitor,1,149
+SAAS-3181,Media Corp 181,Media,SMB,North America,Partner Referral,2025-07-21,Pro,399,Monthly,Active,,,11,4389
+SAAS-3182,Manufacturing Corp 182,Manufacturing,Mid-Market,Europe,Paid Ads,2025-01-17,Pro,399,Annual,Active,,,17,6783
+SAAS-3183,FinTech Corp 183,FinTech,Mid-Market,Asia-Pacific,Paid Ads,2024-01-01,Growth,149,Annual,Active,,,30,4470
+SAAS-3184,Manufacturing Corp 184,Manufacturing,Mid-Market,North America,Paid Ads,2026-01-26,Pro,399,Annual,Churned,2026-02-25,Missing Features,1,399
+SAAS-3185,Logistics Corp 185,Logistics,Enterprise,Asia-Pacific,Partner Referral,2025-10-12,Pro,399,Monthly,Churned,2026-01-10,Switched to Competitor,3,1197
+SAAS-3186,Healthcare Corp 186,Healthcare,Mid-Market,North America,Product-Led,2025-05-02,Growth,149,Monthly,Churned,2026-01-27,Low Adoption,9,1341
+SAAS-3187,Manufacturing Corp 187,Manufacturing,Mid-Market,Latin America,Organic Search,2024-12-27,Enterprise,999,Annual,Active,,,18,17982
+SAAS-3188,EdTech Corp 188,EdTech,SMB,Europe,Outbound Sales,2024-01-10,Starter,49,Monthly,Churned,2025-11-30,Switched to Competitor,23,1127
+SAAS-3189,Healthcare Corp 189,Healthcare,Enterprise,Asia-Pacific,Organic Search,2024-10-14,Enterprise,999,Monthly,Churned,2025-11-08,Price / Budget,13,12987
+SAAS-3190,Healthcare Corp 190,Healthcare,Mid-Market,Europe,Organic Search,2025-08-25,Growth,149,Monthly,Churned,2025-12-23,Poor Support,4,596
+SAAS-3191,Logistics Corp 191,Logistics,Mid-Market,Latin America,Organic Search,2025-03-13,Pro,399,Monthly,Active,,,15,5985
+SAAS-3192,EdTech Corp 192,EdTech,SMB,North America,Paid Ads,2024-02-18,Starter,49,Monthly,Active,,,28,1372
+SAAS-3193,Media Corp 193,Media,SMB,Latin America,Organic Search,2024-09-12,Starter,49,Monthly,Churned,2025-01-10,Price / Budget,4,196
+SAAS-3194,Manufacturing Corp 194,Manufacturing,SMB,North America,Outbound Sales,2024-09-01,Pro,399,Annual,Active,,,22,8778
+SAAS-3195,Manufacturing Corp 195,Manufacturing,SMB,Latin America,Product-Led,2024-05-07,Starter,49,Monthly,Churned,2025-04-02,Price / Budget,11,539
+SAAS-3196,Logistics Corp 196,Logistics,Mid-Market,North America,Organic Search,2025-11-24,Growth,149,Monthly,Active,,,7,1043
+SAAS-3197,Manufacturing Corp 197,Manufacturing,Mid-Market,North America,Outbound Sales,2025-01-28,Pro,399,Annual,Active,,,17,6783
+SAAS-3198,Logistics Corp 198,Logistics,SMB,Europe,Organic Search,2024-04-15,Starter,49,Annual,Active,,,26,1274
+SAAS-3199,E-Commerce Corp 199,E-Commerce,SMB,Latin America,Paid Ads,2024-09-05,Starter,49,Monthly,Churned,2026-03-29,Low Adoption,19,931
+SAAS-3200,Logistics Corp 200,Logistics,Mid-Market,Europe,Outbound Sales,2024-11-12,Pro,399,Annual,Active,,,19,7581
+SAAS-3201,Logistics Corp 201,Logistics,Mid-Market,North America,Outbound Sales,2024-12-18,Growth,149,Monthly,Active,,,18,2682
+SAAS-3202,Logistics Corp 202,Logistics,Mid-Market,Asia-Pacific,Product-Led,2024-11-02,Pro,399,Annual,Active,,,20,7980
+SAAS-3203,Healthcare Corp 203,Healthcare,Mid-Market,Latin America,Product-Led,2024-08-06,Growth,149,Annual,Active,,,23,3427
+SAAS-3204,Manufacturing Corp 204,Manufacturing,Enterprise,Asia-Pacific,Organic Search,2024-03-16,Enterprise,999,Annual,Active,,,27,26973
+SAAS-3205,Healthcare Corp 205,Healthcare,SMB,Europe,Paid Ads,2024-09-25,Growth,149,Monthly,Active,,,21,3129
+SAAS-3206,Manufacturing Corp 206,Manufacturing,Mid-Market,Latin America,Organic Search,2024-12-12,Enterprise,999,Annual,Active,,,18,17982
+SAAS-3207,Media Corp 207,Media,SMB,Europe,Paid Ads,2026-03-24,Starter,49,Monthly,Active,,,3,147
+SAAS-3208,Manufacturing Corp 208,Manufacturing,Mid-Market,Europe,Product-Led,2024-10-28,Pro,399,Annual,Churned,2025-07-25,Missing Features,9,3591
+SAAS-3209,FinTech Corp 209,FinTech,Mid-Market,North America,Paid Ads,2025-06-04,Growth,149,Annual,Active,,,13,1937
+SAAS-3210,Logistics Corp 210,Logistics,Mid-Market,Latin America,Outbound Sales,2024-10-01,Pro,399,Annual,Active,,,21,8379
+SAAS-3211,EdTech Corp 211,EdTech,SMB,Latin America,Outbound Sales,2025-08-08,Starter,49,Annual,Active,,,10,490
+SAAS-3212,E-Commerce Corp 212,E-Commerce,SMB,North America,Outbound Sales,2025-06-08,Growth,149,Monthly,Active,,,12,1788
+SAAS-3213,FinTech Corp 213,FinTech,SMB,Europe,Partner Referral,2025-10-22,Starter,49,Annual,Active,,,8,392
+SAAS-3214,FinTech Corp 214,FinTech,SMB,Asia-Pacific,Organic Search,2025-07-13,Starter,49,Monthly,Churned,2025-12-10,Switched to Competitor,5,245
+SAAS-3215,Logistics Corp 215,Logistics,Enterprise,North America,Partner Referral,2024-10-15,Enterprise,999,Monthly,Active,,,20,19980
+SAAS-3216,Manufacturing Corp 216,Manufacturing,SMB,Europe,Paid Ads,2025-04-30,Starter,49,Monthly,Active,,,14,686
+SAAS-3217,Manufacturing Corp 217,Manufacturing,SMB,Latin America,Paid Ads,2025-03-25,Starter,49,Monthly,Active,,,15,735
+SAAS-3218,Manufacturing Corp 218,Manufacturing,Mid-Market,Asia-Pacific,Partner Referral,2024-08-18,Pro,399,Monthly,Active,,,22,8778
+SAAS-3219,Healthcare Corp 219,Healthcare,SMB,Asia-Pacific,Product-Led,2025-10-06,Growth,149,Annual,Active,,,8,1192
+SAAS-3220,EdTech Corp 220,EdTech,SMB,North America,Partner Referral,2025-08-06,Pro,399,Annual,Active,,,10,3990
+SAAS-3221,EdTech Corp 221,EdTech,SMB,Europe,Organic Search,2025-01-30,Starter,49,Monthly,Active,,,17,833
+SAAS-3222,E-Commerce Corp 222,E-Commerce,Enterprise,Latin America,Outbound Sales,2024-06-09,Enterprise,999,Annual,Active,,,25,24975
+SAAS-3223,E-Commerce Corp 223,E-Commerce,SMB,Latin America,Paid Ads,2025-09-10,Growth,149,Monthly,Churned,2026-05-08,Switched to Competitor,8,1192
+SAAS-3224,EdTech Corp 224,EdTech,Mid-Market,Europe,Product-Led,2024-12-02,Enterprise,999,Monthly,Active,,,19,18981
+SAAS-3225,EdTech Corp 225,EdTech,Mid-Market,Europe,Outbound Sales,2024-09-12,Growth,149,Monthly,Active,,,21,3129
+SAAS-3226,EdTech Corp 226,EdTech,Mid-Market,North America,Paid Ads,2024-06-10,Growth,149,Monthly,Active,,,25,3725
+SAAS-3227,EdTech Corp 227,EdTech,Enterprise,North America,Partner Referral,2024-03-19,Enterprise,999,Annual,Active,,,27,26973
+SAAS-3228,EdTech Corp 228,EdTech,SMB,Latin America,Outbound Sales,2024-12-17,Growth,149,Annual,Active,,,18,2682
+SAAS-3229,EdTech Corp 229,EdTech,SMB,North America,Product-Led,2025-11-03,Starter,49,Annual,Churned,2026-02-01,Missing Features,3,147
+SAAS-3230,FinTech Corp 230,FinTech,Mid-Market,Latin America,Paid Ads,2024-03-20,Pro,399,Annual,Active,,,27,10773
+SAAS-3231,Healthcare Corp 231,Healthcare,SMB,North America,Product-Led,2025-10-18,Growth,149,Annual,Active,,,8,1192
+SAAS-3232,Manufacturing Corp 232,Manufacturing,SMB,Europe,Paid Ads,2025-01-18,Pro,399,Annual,Churned,2025-02-17,Price / Budget,1,399
+SAAS-3233,FinTech Corp 233,FinTech,Mid-Market,Europe,Paid Ads,2024-02-15,Pro,399,Annual,Active,,,28,11172
+SAAS-3234,EdTech Corp 234,EdTech,SMB,Europe,Organic Search,2024-12-31,Starter,49,Monthly,Active,,,18,882
+SAAS-3235,Media Corp 235,Media,Mid-Market,North America,Organic Search,2024-08-11,Pro,399,Monthly,Active,,,22,8778
+SAAS-3236,FinTech Corp 236,FinTech,Mid-Market,Latin America,Paid Ads,2024-12-06,Growth,149,Annual,Active,,,19,2831
+SAAS-3237,Logistics Corp 237,Logistics,Enterprise,Latin America,Outbound Sales,2025-06-07,Enterprise,999,Annual,Active,,,12,11988
+SAAS-3238,Healthcare Corp 238,Healthcare,Mid-Market,Europe,Product-Led,2024-03-22,Growth,149,Monthly,Active,,,27,4023
+SAAS-3239,EdTech Corp 239,EdTech,Mid-Market,Asia-Pacific,Paid Ads,2024-10-11,Growth,149,Annual,Churned,2025-12-05,Switched to Competitor,14,2086
+SAAS-3240,Healthcare Corp 240,Healthcare,Mid-Market,Europe,Paid Ads,2025-09-14,Enterprise,999,Annual,Active,,,9,8991
+SAAS-3241,FinTech Corp 241,FinTech,Mid-Market,Europe,Paid Ads,2024-05-08,Growth,149,Monthly,Active,,,26,3874
+SAAS-3242,E-Commerce Corp 242,E-Commerce,SMB,Europe,Paid Ads,2025-03-10,Starter,49,Monthly,Churned,2025-11-05,Missing Features,8,392
+SAAS-3243,EdTech Corp 243,EdTech,SMB,Latin America,Outbound Sales,2025-06-01,Growth,149,Monthly,Churned,2026-01-27,Price / Budget,8,1192
+SAAS-3244,Logistics Corp 244,Logistics,SMB,Europe,Partner Referral,2025-01-24,Starter,49,Monthly,Active,,,17,833
+SAAS-3245,Healthcare Corp 245,Healthcare,Enterprise,North America,Organic Search,2025-05-27,Enterprise,999,Annual,Active,,,13,12987
+SAAS-3246,EdTech Corp 246,EdTech,SMB,North America,Outbound Sales,2024-02-09,Pro,399,Annual,Active,,,29,11571
+SAAS-3247,Media Corp 247,Media,SMB,Asia-Pacific,Organic Search,2025-10-28,Starter,49,Monthly,Churned,2026-02-25,Price / Budget,4,196
+SAAS-3248,Media Corp 248,Media,SMB,Latin America,Paid Ads,2024-09-17,Starter,49,Monthly,Active,,,21,1029
+SAAS-3249,Media Corp 249,Media,Mid-Market,North America,Product-Led,2024-07-12,Enterprise,999,Annual,Active,,,23,22977
+SAAS-3250,E-Commerce Corp 250,E-Commerce,Mid-Market,North America,Organic Search,2025-10-13,Pro,399,Annual,Active,,,8,3192
+SAAS-3251,Healthcare Corp 251,Healthcare,Mid-Market,North America,Organic Search,2024-03-12,Pro,399,Annual,Active,,,28,11172
+SAAS-3252,Media Corp 252,Media,SMB,Latin America,Paid Ads,2025-05-29,Pro,399,Annual,Active,,,13,5187
+SAAS-3253,Manufacturing Corp 253,Manufacturing,SMB,North America,Paid Ads,2024-03-22,Starter,49,Monthly,Churned,2025-02-15,Price / Budget,11,539
+SAAS-3254,E-Commerce Corp 254,E-Commerce,Mid-Market,North America,Product-Led,2026-03-19,Enterprise,999,Annual,Active,,,3,2997
+SAAS-3255,Manufacturing Corp 255,Manufacturing,SMB,Latin America,Partner Referral,2025-01-14,Growth,149,Monthly,Active,,,17,2533
+SAAS-3256,FinTech Corp 256,FinTech,Enterprise,Asia-Pacific,Organic Search,2024-01-04,Enterprise,999,Annual,Active,,,30,29970
+SAAS-3257,E-Commerce Corp 257,E-Commerce,SMB,Latin America,Product-Led,2025-02-27,Growth,149,Monthly,Active,,,16,2384
+SAAS-3258,Manufacturing Corp 258,Manufacturing,Mid-Market,Latin America,Paid Ads,2025-09-13,Pro,399,Annual,Active,,,9,3591
+SAAS-3259,E-Commerce Corp 259,E-Commerce,Mid-Market,Europe,Product-Led,2025-08-08,Pro,399,Monthly,Active,,,10,3990
+SAAS-3260,EdTech Corp 260,EdTech,Enterprise,Latin America,Product-Led,2024-09-03,Pro,399,Annual,Active,,,22,8778
+SAAS-3261,E-Commerce Corp 261,E-Commerce,Enterprise,Asia-Pacific,Paid Ads,2026-01-06,Pro,399,Annual,Active,,,5,1995
+SAAS-3262,Manufacturing Corp 262,Manufacturing,Mid-Market,Europe,Product-Led,2026-02-23,Enterprise,999,Annual,Active,,,4,3996
+SAAS-3263,Media Corp 263,Media,Mid-Market,Latin America,Paid Ads,2024-08-16,Growth,149,Monthly,Churned,2025-07-12,Poor Support,11,1639
+SAAS-3264,Healthcare Corp 264,Healthcare,Enterprise,Latin America,Product-Led,2026-01-24,Pro,399,Annual,Active,,,5,1995
+SAAS-3265,Logistics Corp 265,Logistics,Mid-Market,Europe,Organic Search,2025-02-08,Growth,149,Annual,Active,,,16,2384
+SAAS-3266,Healthcare Corp 266,Healthcare,Mid-Market,Europe,Organic Search,2025-09-05,Growth,149,Monthly,Active,,,9,1341
+SAAS-3267,Manufacturing Corp 267,Manufacturing,SMB,Asia-Pacific,Outbound Sales,2024-03-01,Pro,399,Annual,Active,,,28,11172
+SAAS-3268,Manufacturing Corp 268,Manufacturing,SMB,Latin America,Partner Referral,2025-11-06,Pro,399,Annual,Churned,2026-03-06,Switched to Competitor,4,1596
+SAAS-3269,FinTech Corp 269,FinTech,Mid-Market,Asia-Pacific,Partner Referral,2025-12-14,Enterprise,999,Monthly,Churned,2026-03-14,Poor Support,3,2997
+SAAS-3270,Healthcare Corp 270,Healthcare,Mid-Market,Latin America,Outbound Sales,2024-10-25,Enterprise,999,Annual,Active,,,20,19980
+SAAS-3271,Media Corp 271,Media,Mid-Market,Europe,Outbound Sales,2025-03-13,Pro,399,Annual,Churned,2025-09-09,Low Adoption,6,2394
+SAAS-3272,Logistics Corp 272,Logistics,SMB,Europe,Outbound Sales,2024-09-07,Starter,49,Monthly,Active,,,22,1078
+SAAS-3273,Manufacturing Corp 273,Manufacturing,SMB,Latin America,Partner Referral,2025-10-09,Growth,149,Monthly,Churned,2025-11-08,Price / Budget,1,149
+SAAS-3274,Logistics Corp 274,Logistics,Mid-Market,Latin America,Partner Referral,2025-12-11,Pro,399,Monthly,Active,,,6,2394
+SAAS-3275,E-Commerce Corp 275,E-Commerce,SMB,Europe,Outbound Sales,2025-12-18,Starter,49,Monthly,Active,,,6,294
+SAAS-3276,Media Corp 276,Media,Mid-Market,North America,Paid Ads,2025-11-05,Enterprise,999,Annual,Active,,,7,6993
+SAAS-3277,Healthcare Corp 277,Healthcare,Mid-Market,Europe,Organic Search,2025-07-29,Growth,149,Annual,Churned,2025-09-27,Poor Support,2,298
+SAAS-3278,FinTech Corp 278,FinTech,SMB,North America,Product-Led,2026-03-12,Starter,49,Monthly,Churned,2026-05-11,Switched to Competitor,2,98
+SAAS-3279,Logistics Corp 279,Logistics,SMB,North America,Organic Search,2024-08-30,Starter,49,Monthly,Active,,,22,1078
+SAAS-3280,E-Commerce Corp 280,E-Commerce,SMB,Latin America,Organic Search,2025-07-17,Starter,49,Monthly,Active,,,11,539
+SAAS-3281,Logistics Corp 281,Logistics,SMB,Asia-Pacific,Paid Ads,2026-01-01,Starter,49,Annual,Active,,,6,294
+SAAS-3282,EdTech Corp 282,EdTech,SMB,Europe,Organic Search,2024-10-03,Starter,49,Monthly,Active,,,21,1029
+SAAS-3283,Healthcare Corp 283,Healthcare,Enterprise,Europe,Partner Referral,2024-01-11,Pro,399,Monthly,Active,,,30,11970
+SAAS-3284,Manufacturing Corp 284,Manufacturing,Mid-Market,North America,Product-Led,2024-12-23,Pro,399,Monthly,Active,,,18,7182
+SAAS-3285,Manufacturing Corp 285,Manufacturing,Mid-Market,Latin America,Outbound Sales,2025-08-29,Growth,149,Monthly,Active,,,10,1490
+SAAS-3286,FinTech Corp 286,FinTech,Enterprise,Asia-Pacific,Paid Ads,2025-11-25,Enterprise,999,Monthly,Active,,,7,6993
+SAAS-3287,Media Corp 287,Media,Enterprise,Europe,Partner Referral,2025-10-12,Enterprise,999,Monthly,Active,,,8,7992
+SAAS-3288,Healthcare Corp 288,Healthcare,Mid-Market,North America,Partner Referral,2025-07-21,Enterprise,999,Monthly,Active,,,11,10989
+SAAS-3289,Logistics Corp 289,Logistics,Mid-Market,North America,Outbound Sales,2024-01-15,Pro,399,Annual,Active,,,29,11571
+SAAS-3290,FinTech Corp 290,FinTech,Mid-Market,Europe,Product-Led,2024-08-18,Growth,149,Monthly,Churned,2025-08-13,Price / Budget,12,1788
+SAAS-3291,Media Corp 291,Media,SMB,North America,Partner Referral,2024-11-02,Starter,49,Monthly,Churned,2026-05-26,Low Adoption,19,931
+SAAS-3292,Logistics Corp 292,Logistics,Mid-Market,North America,Partner Referral,2024-01-07,Pro,399,Annual,Active,,,30,11970
+SAAS-3293,FinTech Corp 293,FinTech,SMB,Latin America,Paid Ads,2024-03-27,Starter,49,Annual,Active,,,27,1323
+SAAS-3294,EdTech Corp 294,EdTech,SMB,Asia-Pacific,Partner Referral,2025-03-14,Growth,149,Monthly,Churned,2025-11-09,Low Adoption,8,1192
+SAAS-3295,Manufacturing Corp 295,Manufacturing,Mid-Market,North America,Paid Ads,2024-10-18,Growth,149,Monthly,Active,,,20,2980
+SAAS-3296,FinTech Corp 296,FinTech,SMB,Latin America,Paid Ads,2024-11-28,Growth,149,Annual,Active,,,19,2831
+SAAS-3297,FinTech Corp 297,FinTech,Mid-Market,Europe,Paid Ads,2024-12-18,Pro,399,Monthly,Active,,,18,7182
+SAAS-3298,EdTech Corp 298,EdTech,SMB,Latin America,Organic Search,2026-02-18,Starter,49,Monthly,Active,,,4,196
+SAAS-3299,Media Corp 299,Media,Mid-Market,Europe,Outbound Sales,2025-12-24,Pro,399,Annual,Active,,,6,2394
+SAAS-3300,FinTech Corp 300,FinTech,SMB,North America,Partner Referral,2024-07-15,Pro,399,Annual,Active,,,23,9177
